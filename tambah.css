@@ -1,0 +1,56 @@
+*{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: rgb(66, 75, 116);
+    /* padding: 10px; */
+    display: flex;
+    justify-content: space-between;
+}
+
+.profile-login-btn ul{
+    display: flex;
+    gap: 25px;
+    font-size: 18px;
+    margin-right: 25px;
+}
+
+.btn-log-prof li{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo{
+    color: white;
+    margin-left: 25px;
+}
+.btn-log-prof a{
+    display: flex;
+    text-decoration: none;
+    color: white;
+}
+
+/* container */
+.container{
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form{
+    margin-top: 25px;
+    padding: 25px;
+    border: 1px solid rgb(203, 203, 203);
+    border-radius: 15px;
+}
+
+
+

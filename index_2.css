@@ -1,0 +1,246 @@
+*{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: rgb(66, 75, 116);
+    /* padding: 10px; */
+    display: flex;
+    justify-content: space-between;
+}
+
+.profile-login-btn ul{
+    display: flex;
+    gap: 25px;
+    font-size: 18px;
+    margin-right: 25px;
+}
+
+.btn-log-prof li{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo{
+    color: white;
+    margin-left: 25px;
+}
+.btn-log-prof a{
+    display: flex;
+    text-decoration: none;
+    color: white;
+}
+
+/* container */
+.container{
+    padding: 25px;
+    /* display: flex; */
+    align-items: center;
+}
+
+/* tambah(btn) & filter */
+
+form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+select, option{
+    border-radius: 5px;
+    padding: 5px;
+    margin-left: 10px;
+}
+
+label{
+    margin-left: 20px;
+}
+
+.tambah-filter{
+    gap: 25px;
+}
+
+.tambah{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+.btn-tambah{
+    display: flex;
+    background-color: green;
+    border: none;
+    border-radius: 4px;
+}
+
+.btn-tambah, a{
+    color: white;
+    padding: 5px;
+    text-decoration: none;
+}
+
+/* card */
+.card-container{
+    display: flex;
+    gap: 20px;
+}
+
+/* ===== Button ===== */
+    .btn {
+        padding: 8px 14px;
+        border-radius: 6px;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    .btn-print { background: #6c757d; color: white; }
+    .btn-add { background: #198754; color: white; }
+    .btn-edit { background: #0d6efd; color: white; }
+    .btn-delete { background: #dc3545; color: white; }
+
+    .action-btns {
+        margin-top: 15px;
+    }
+
+    /* ===== Todo Grid ===== */
+    .container {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    .todo-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 20px;
+        display: flex;
+    }
+
+    /* ===== Card ===== */
+    .todo-card {
+        padding: 20px;
+        border-radius: 14px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .todo-card.light {
+        background: #fff;
+        border: 1px solid rgb(179, 179, 179);
+    }
+
+    .todo-card.dark {
+        background: #000;
+        color: #868686;
+    }
+
+    .todo-card h5 {
+        margin-bottom: 10px;
+    }
+
+    .line-through {
+        text-decoration: line-through;
+    }
+
+    .todo-card p {
+        margin-top: 10px;
+    }
+
+    .todo-actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 12px;
+    }
+
+    button{
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* Style dasar untuk ikon hati */
+.fav-icon {
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: #ccc; /* Warna abu-abu default */
+    transition: color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+/* Warna saat sudah menjadi favorit (active) */
+.fav-icon.active {
+    color: #ff4d4d; /* Warna merah */
+    text-shadow: 0 0 5px rgba(255, 77, 77, 0.3);
+}
+
+/* Container navigasi */
+.btn-log-prof {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Dropdown logic */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 100;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.dropdown-content a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+/* Munculkan saat hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Badge angka favorit */
+.badge {
+    background: #ff4d4d;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+/* Warna hati di dalam card */
+.fav-icon {
+    text-decoration: none;
+    color: #ccc; /* Abu-abu default */
+    font-size: 1.2rem;
+}
+
+.fav-icon.active {
+    color: #ff4d4d; /* Merah saat aktif */
+}
